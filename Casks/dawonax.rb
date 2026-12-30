@@ -2,8 +2,8 @@
 # frozen_string_literal: true
 
 cask "dawonax" do
-  version "1.0.7"
-  sha256 "e011df2327131e199d9ee1d4f0559af023a3dc15b4f574aaaaf8e6190828e331"
+  version "1.0.9"
+  sha256 "5295c8ea3e44b5fb795506df81b9947be61d389eb3285d92dc7af0ae756e18eb"
 
   url "https://github.com/whereisdw/dawonax-mac/releases/download/v#{version}/DawonAX-#{version}-macOS.dmg"
   name "DawonAX"
